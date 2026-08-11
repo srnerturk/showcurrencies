@@ -1,0 +1,38 @@
+{
+  "name": "money-query",
+  "version": "1.0.0",
+  "description": "Terminalde TCMB döviz kurlarını ve gram altın fiyatını tablo olarak gösterir",
+  "type": "module",
+  "main": "app.js",
+  "bin": {
+    "showmoney": "./bin/showmoney.js"
+  },
+  "scripts": {
+    "start": "node app.js",
+    "link": "npm link",
+    "unlink": "npm unlink -g money-query"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "tcmb",
+    "doviz",
+    "exchange-rates",
+    "gold",
+    "cli",
+    "terminal",
+    "turkey"
+  ],
+  "files": [
+    "app.js",
+    "bin/",
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  },
+  "license": "MIT"
+}
